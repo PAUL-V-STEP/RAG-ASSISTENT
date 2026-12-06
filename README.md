@@ -4,6 +4,10 @@
 
 Полное описание шагов [0]–[11], переменных и `qa_tool` — **[assistant_api/README.md](assistant_api/README.md)**. ТЗ — `docs/ТЗ-RAG-AL.md`.
 
+## Пакет передачи проекта
+
+Краткий обзор, Data Card, Model Card, руководство по промптам, метрики и риски — **[docs/handoff/](docs/handoff/README.md)**.
+
 ## Схемы
 
 Блоки системы:
